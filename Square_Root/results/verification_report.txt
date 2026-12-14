@@ -1,0 +1,43 @@
+==========================================
+    IEEE 754 FP32 SQUARE ROOT TEST
+    Reference: Berkeley SoftFloat
+==========================================
+RTL rounding mode encoding:
+000 : RNE
+001 : RTZ
+010 : RDN
+011 : RUP
+100 : RMM
+==========================================
+Progress: 50000 tests | Passed: 50000 | Failed: 0
+Progress: 100000 tests | Passed: 100000 | Failed: 0
+Progress: 150000 tests | Passed: 150000 | Failed: 0
+Progress: 200000 tests | Passed: 200000 | Failed: 0
+Progress: 250000 tests | Passed: 250000 | Failed: 0
+Progress: 300000 tests | Passed: 300000 | Failed: 0
+Progress: 350000 tests | Passed: 350000 | Failed: 0
+Progress: 400000 tests | Passed: 400000 | Failed: 0
+
+==========================================
+        FINAL VERIFICATION REPORT
+==========================================
+Total tests       : 420665
+Passed tests      : 420665
+Failed tests      : 0
+Result errors     : 0
+Flag errors       : 0
+Accepted NaN differences : 160180
+Success rate      : 100.0000%
+
+==========================================
+         ROUNDING MODE STATISTICS
+==========================================
+RNE | Total: 84133 | Passed: 84133 | Failed: 0
+RTZ | Total: 84133 | Passed: 84133 | Failed: 0
+RDN | Total: 84133 | Passed: 84133 | Failed: 0
+RUP | Total: 84133 | Passed: 84133 | Failed: 0
+RMM | Total: 84133 | Passed: 84133 | Failed: 0
+==========================================
+ALL TESTS PASSED
+FP32 SQUARE ROOT VERIFICATION SUCCESSFUL
+/home/nishant/github/IEEE-754-Floating-Point-Unit/Square_Root/testbench/tb_FPSR_fpu.v:417: $finish called at 420665000 (1ps)

@@ -1,0 +1,7 @@
+
+========== VERIFICATION SUMMARY ==========
+Total tests : 56384
+Passed      : 56384
+Failed      : 0
+===========================================
+/home/nishant/github/IEEE-754-Floating-Point-Unit/FMA/testbench/tb_FMA.v:123: $finish called at 56384000 (1ps)

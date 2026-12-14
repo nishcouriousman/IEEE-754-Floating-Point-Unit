@@ -1,0 +1,27 @@
+# Simulation files
+*.vvp
+*.vcd
+*.fst
+*.out
+
+# Compiled C files
+*.o
+*.a
+*.so
+*.exe
+
+# Executables
+fma_sim
+sqrt_sim
+fma_test
+gen_vectors
+softfloat_ref
+sqrt_softfloat
+
+# Temporary directories
+build/
+__pycache__/
+
+# Editor files
+*.swp
+*~
